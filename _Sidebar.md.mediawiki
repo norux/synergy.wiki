@@ -1,6 +1,6 @@
 =[[Home]]=
 
-* 빌드 방법
+* [빌드 방법](https://github.com/kh1143/synergy/wiki/빌드-방법)
 
 #### 참조; 시너지의 위키
 
